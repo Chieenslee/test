@@ -1,0 +1,5 @@
+{
+  "name": "Trung Tâm Bảo Hành ElectroFix",
+  "description": "Hệ thống quản lý bảo hành và sửa chữa toàn diện cho các trung tâm dịch vụ điện tử. Tính năng bao gồm tra cứu bảo hành, theo dõi kho, chẩn đoán AI và thông báo khách hàng tự động.",
+  "requestFramePermissions": []
+}
